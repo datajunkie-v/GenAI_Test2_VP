@@ -1,0 +1,73 @@
+# All tunable settings live here. Nothing below is hard-coded in the code.
+
+corpus:
+  docs_dir: docs
+  index_dir: index
+  documents:
+    - file: datetime.rst
+      title: "datetime - Basic date and time types"
+      version: "Python 3.12.7"
+      url: https://docs.python.org/3.12/library/datetime.html
+      source: https://github.com/python/cpython/blob/v3.12.7/Doc/library/datetime.rst
+    - file: time.rst
+      title: "time - Time access and conversions"
+      version: "Python 3.12.7"
+      url: https://docs.python.org/3.12/library/time.html
+      source: https://github.com/python/cpython/blob/v3.12.7/Doc/library/time.rst
+    - file: pathlib.rst
+      title: "pathlib - Object-oriented filesystem paths"
+      version: "Python 3.12.7"
+      url: https://docs.python.org/3.12/library/pathlib.html
+      source: https://github.com/python/cpython/blob/v3.12.7/Doc/library/pathlib.rst
+    - file: os.path.rst
+      title: "os.path - Common pathname manipulations"
+      version: "Python 3.12.7"
+      url: https://docs.python.org/3.12/library/os.path.html
+      source: https://github.com/python/cpython/blob/v3.12.7/Doc/library/os.path.rst
+
+chunking:
+  max_chars: 1200        # soft cap for one chunk; entries/tables are split on paragraph or row lines
+  table_rows_per_chunk: 8
+
+embeddings:
+  provider: ollama
+  model: nomic-embed-text
+  base_url: http://localhost:11434
+  query_prefix: "search_query: "      # nomic-embed-text expects these task prefixes
+  doc_prefix: "search_document: "
+  batch_size: 32
+  timeout_s: 120
+
+llm:
+  provider: ollama
+  model: qwen2.5:3b-instruct
+  base_url: http://localhost:11434
+  temperature: 0.0
+  num_ctx: 4096
+  num_thread: 4          # match the 4-core target server
+  num_gpu: 0             # CPU only, like the target; remove to let Ollama use a GPU
+  timeout_s: 120
+  max_tokens:
+    grade: 15
+    rewrite: 40
+    generate: 220
+    verify: 60
+
+retrieval:
+  top_k: 8               # passages retrieved per attempt (hit@k uses this k)
+  retry_top_k: 12        # the corrective retry also widens the search
+  grade_k: 4             # best-ranked candidates shown to the sufficiency grader
+  rrf_k: 60              # reciprocal rank fusion constant
+  entry_boost: 0.05      # added to the fused score when the question names a chunk's API entry
+  grade_passage_chars: 800 # the grader only needs the start of each chunk (heading + signature); prompt size drives CPU latency
+  max_passage_chars: 1500 # safety cap only; chunks are <= ~1400 chars so nothing is cut
+
+graph:
+  max_retrieval_retries: 1
+  max_generation_retries: 1
+  recursion_limit: 25    # LangGraph safety net on top of the counters above
+
+api:
+  max_question_chars: 1000
+  request_timeout_s: 90
+  warmup: true

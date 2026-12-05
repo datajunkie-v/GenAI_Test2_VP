@@ -1,0 +1,20 @@
+{"id": "q01", "trace": [{"node": "retrieve", "ms": 2296}, {"node": "grade", "ms": 1687}, {"node": "generate", "ms": 6445}, {"node": "verify", "ms": 1488}, {"node": "accept", "ms": 0}]}
+{"id": "q02", "trace": [{"node": "retrieve", "ms": 2309}, {"node": "grade", "ms": 1943}, {"node": "generate", "ms": 4043}, {"node": "verify", "ms": 5371}, {"node": "generate", "ms": 4585}, {"node": "verify", "ms": 2642}, {"node": "accept", "ms": 0}]}
+{"id": "q03", "trace": [{"node": "retrieve", "ms": 4886}, {"node": "grade", "ms": 12095}, {"node": "rewrite", "ms": 2786}, {"node": "retrieve", "ms": 2463}, {"node": "grade", "ms": 12779}, {"node": "refuse", "ms": 0}]}
+{"id": "q04", "trace": [{"node": "retrieve", "ms": 2237}, {"node": "grade", "ms": 3038}, {"node": "generate", "ms": 12831}, {"node": "verify", "ms": 3269}, {"node": "accept", "ms": 0}]}
+{"id": "q05", "trace": [{"node": "retrieve", "ms": 2308}, {"node": "grade", "ms": 15288}, {"node": "generate", "ms": 19431}, {"node": "verify", "ms": 1923}, {"node": "accept", "ms": 0}]}
+{"id": "q06", "trace": [{"node": "retrieve", "ms": 2281}, {"node": "grade", "ms": 15596}, {"node": "generate", "ms": 24724}, {"node": "verify", "ms": 13143}, {"node": "accept", "ms": 0}]}
+{"id": "q07", "trace": [{"node": "retrieve", "ms": 2469}, {"node": "grade", "ms": 7719}, {"node": "generate", "ms": 12486}, {"node": "verify", "ms": 2849}, {"node": "accept", "ms": 0}]}
+{"id": "q08", "trace": [{"node": "retrieve", "ms": 2363}, {"node": "grade", "ms": 10839}, {"node": "generate", "ms": 6948}, {"node": "verify", "ms": 7096}, {"node": "accept", "ms": 0}]}
+{"id": "q09", "trace": [{"node": "retrieve", "ms": 2408}, {"node": "grade", "ms": 14042}, {"node": "generate", "ms": 20497}, {"node": "verify", "ms": 11902}, {"node": "accept", "ms": 0}]}
+{"id": "q10", "trace": [{"node": "retrieve", "ms": 2280}, {"node": "grade", "ms": 30125}, {"node": "generate", "ms": 25330}, {"node": "verify", "ms": 20516}, {"node": "accept", "ms": 0}]}
+{"id": "q11", "trace": [{"node": "retrieve", "ms": 2692}, {"node": "grade", "ms": 22657}, {"node": "generate", "ms": 16562}, {"node": "verify", "ms": 13845}, {"node": "generate", "ms": 4778}, {"node": "verify", "ms": 2063}, {"node": "accept", "ms": 0}]}
+{"id": "q12", "trace": [{"node": "retrieve", "ms": 2957}, {"node": "grade", "ms": 3167}, {"node": "generate", "ms": 11133}, {"node": "refuse", "ms": 0}]}
+{"id": "q13", "trace": [{"node": "retrieve", "ms": 2269}, {"node": "grade", "ms": 5065}, {"node": "rewrite", "ms": 5145}, {"node": "retrieve", "ms": 2489}, {"node": "grade", "ms": 2355}, {"node": "refuse", "ms": 0}]}
+{"id": "q14", "trace": [{"node": "retrieve", "ms": 177}, {"node": "grade", "ms": 13938}, {"node": "generate", "ms": 5450}, {"node": "refuse", "ms": 0}]}
+{"id": "q15", "trace": [{"node": "retrieve", "ms": 2697}, {"node": "grade", "ms": 6486}, {"node": "generate", "ms": 13314}, {"node": "verify", "ms": 11071}, {"node": "accept", "ms": 0}]}
+{"id": "q16", "trace": [{"node": "retrieve", "ms": 3202}, {"node": "grade", "ms": 9395}, {"node": "rewrite", "ms": 6449}, {"node": "retrieve", "ms": 2232}, {"node": "grade", "ms": 12763}, {"node": "generate", "ms": 15700}, {"node": "verify", "ms": 6689}, {"node": "generate", "ms": 2333}, {"node": "refuse", "ms": 0}]}
+{"id": "q17", "trace": [{"node": "retrieve", "ms": 2878}, {"node": "grade", "ms": 0}, {"node": "rewrite", "ms": 2295}, {"node": "retrieve", "ms": 209}, {"node": "grade", "ms": 0}, {"node": "refuse", "ms": 0}]}
+{"id": "q18", "trace": [{"node": "retrieve", "ms": 211}, {"node": "grade", "ms": 0}, {"node": "rewrite", "ms": 4275}, {"node": "retrieve", "ms": 209}, {"node": "grade", "ms": 0}, {"node": "refuse", "ms": 0}]}
+{"id": "q19", "trace": [{"node": "retrieve", "ms": 268}, {"node": "grade", "ms": 0}, {"node": "rewrite", "ms": 3035}, {"node": "retrieve", "ms": 90}, {"node": "grade", "ms": 0}, {"node": "refuse", "ms": 0}]}
+{"id": "q20", "trace": [{"node": "retrieve", "ms": 76}, {"node": "grade", "ms": 0}, {"node": "rewrite", "ms": 3114}, {"node": "retrieve", "ms": 382}, {"node": "grade", "ms": 0}, {"node": "refuse", "ms": 0}]}

@@ -1,0 +1,10 @@
+fastapi==0.165.1
+httpx==0.29.0
+langgraph==1.2.25
+numpy==2.5.3
+pydantic==2.13.5
+pytest==9.1.1
+PyYAML==6.0.3
+rank-bm25==0.2.2
+streamlit==1.68.0
+uvicorn==0.54.0

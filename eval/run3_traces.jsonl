@@ -1,0 +1,20 @@
+{"id": "q01", "trace": [{"node": "retrieve", "ms": 2387}, {"node": "grade", "ms": 1870}, {"node": "generate", "ms": 6882}, {"node": "verify", "ms": 359}, {"node": "accept", "ms": 0}]}
+{"id": "q02", "trace": [{"node": "retrieve", "ms": 2556}, {"node": "grade", "ms": 2642}, {"node": "generate", "ms": 5125}, {"node": "verify", "ms": 4236}, {"node": "generate", "ms": 4142}, {"node": "verify", "ms": 2207}, {"node": "accept", "ms": 0}]}
+{"id": "q03", "trace": [{"node": "retrieve", "ms": 2386}, {"node": "grade", "ms": 10219}, {"node": "rewrite", "ms": 2987}, {"node": "retrieve", "ms": 2176}, {"node": "grade", "ms": 11977}, {"node": "refuse", "ms": 0}]}
+{"id": "q04", "trace": [{"node": "retrieve", "ms": 2227}, {"node": "grade", "ms": 1156}, {"node": "generate", "ms": 10908}, {"node": "verify", "ms": 536}, {"node": "accept", "ms": 0}]}
+{"id": "q05", "trace": [{"node": "retrieve", "ms": 2437}, {"node": "grade", "ms": 2588}, {"node": "generate", "ms": 2503}, {"node": "refuse", "ms": 0}]}
+{"id": "q06", "trace": [{"node": "retrieve", "ms": 2145}, {"node": "grade", "ms": 1239}, {"node": "generate", "ms": 7335}, {"node": "verify", "ms": 2381}, {"node": "accept", "ms": 0}]}
+{"id": "q07", "trace": [{"node": "retrieve", "ms": 2143}, {"node": "grade", "ms": 1040}, {"node": "generate", "ms": 13187}, {"node": "refuse", "ms": 0}]}
+{"id": "q08", "trace": [{"node": "retrieve", "ms": 2118}, {"node": "grade", "ms": 2061}, {"node": "generate", "ms": 5048}, {"node": "verify", "ms": 2526}, {"node": "accept", "ms": 0}]}
+{"id": "q09", "trace": [{"node": "retrieve", "ms": 2273}, {"node": "grade", "ms": 1908}, {"node": "generate", "ms": 9922}, {"node": "verify", "ms": 525}, {"node": "accept", "ms": 0}]}
+{"id": "q10", "trace": [{"node": "retrieve", "ms": 2201}, {"node": "grade", "ms": 2308}, {"node": "generate", "ms": 6390}, {"node": "verify", "ms": 517}, {"node": "accept", "ms": 0}]}
+{"id": "q11", "trace": [{"node": "retrieve", "ms": 2155}, {"node": "grade", "ms": 844}, {"node": "generate", "ms": 3131}, {"node": "verify", "ms": 6722}, {"node": "generate", "ms": 4136}, {"node": "verify", "ms": 1409}, {"node": "accept", "ms": 0}]}
+{"id": "q12", "trace": [{"node": "retrieve", "ms": 2570}, {"node": "grade", "ms": 945}, {"node": "generate", "ms": 1395}, {"node": "refuse", "ms": 0}]}
+{"id": "q13", "trace": [{"node": "retrieve", "ms": 268}, {"node": "grade", "ms": 1535}, {"node": "rewrite", "ms": 4768}, {"node": "retrieve", "ms": 2180}, {"node": "grade", "ms": 1258}, {"node": "refuse", "ms": 0}]}
+{"id": "q14", "trace": [{"node": "retrieve", "ms": 79}, {"node": "grade", "ms": 1117}, {"node": "generate", "ms": 1385}, {"node": "refuse", "ms": 0}]}
+{"id": "q15", "trace": [{"node": "retrieve", "ms": 221}, {"node": "grade", "ms": 1438}, {"node": "generate", "ms": 9403}, {"node": "verify", "ms": 2679}, {"node": "accept", "ms": 0}]}
+{"id": "q16", "trace": [{"node": "retrieve", "ms": 2237}, {"node": "grade", "ms": 9179}, {"node": "rewrite", "ms": 5134}, {"node": "retrieve", "ms": 2153}, {"node": "grade", "ms": 11412}, {"node": "generate", "ms": 2658}, {"node": "refuse", "ms": 0}]}
+{"id": "q17", "trace": [{"node": "retrieve", "ms": 2127}, {"node": "grade", "ms": 0}, {"node": "rewrite", "ms": 2092}, {"node": "retrieve", "ms": 81}, {"node": "grade", "ms": 0}, {"node": "refuse", "ms": 0}]}
+{"id": "q18", "trace": [{"node": "retrieve", "ms": 90}, {"node": "grade", "ms": 0}, {"node": "rewrite", "ms": 3667}, {"node": "retrieve", "ms": 62}, {"node": "grade", "ms": 0}, {"node": "refuse", "ms": 0}]}
+{"id": "q19", "trace": [{"node": "retrieve", "ms": 68}, {"node": "grade", "ms": 0}, {"node": "rewrite", "ms": 3306}, {"node": "retrieve", "ms": 304}, {"node": "grade", "ms": 0}, {"node": "refuse", "ms": 0}]}
+{"id": "q20", "trace": [{"node": "retrieve", "ms": 287}, {"node": "grade", "ms": 0}, {"node": "rewrite", "ms": 5730}, {"node": "retrieve", "ms": 2248}, {"node": "grade", "ms": 0}, {"node": "refuse", "ms": 0}]}

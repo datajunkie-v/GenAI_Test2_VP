@@ -1,0 +1,5 @@
+{"id": "q01", "trace": [{"node": "retrieve", "ms": 2644}, {"node": "grade", "ms": 3780}, {"node": "generate", "ms": 9640}, {"node": "verify", "ms": 2430}, {"node": "accept", "ms": 0}]}
+{"id": "q02", "trace": [{"node": "retrieve", "ms": 2237}, {"node": "grade", "ms": 17747}, {"node": "generate", "ms": 14895}, {"node": "verify", "ms": 11101}, {"node": "accept", "ms": 0}]}
+{"id": "q04", "trace": [{"node": "retrieve", "ms": 2356}, {"node": "grade", "ms": 17785}, {"node": "generate", "ms": 24979}, {"node": "verify", "ms": 16524}, {"node": "accept", "ms": 0}]}
+{"id": "q12", "trace": [{"node": "retrieve", "ms": 2462}, {"node": "grade", "ms": 7507}, {"node": "generate", "ms": 6106}, {"node": "refuse", "ms": 0}]}
+{"id": "q13", "trace": [{"node": "retrieve", "ms": 2159}, {"node": "grade", "ms": 17713}, {"node": "rewrite", "ms": 4074}, {"node": "retrieve", "ms": 2142}, {"node": "grade", "ms": 718}, {"node": "refuse", "ms": 0}]}
